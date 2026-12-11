@@ -33,3 +33,4 @@ Enter a number: 7
 ODD
 ```
 ## Result
+Thus, the Python program to check whether a given number is even or odd using if...else was written and executed successfully, and the output was verified.
